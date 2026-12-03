@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Horizon</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../javascript/script.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Poppins&display=swap" rel="stylesheet">
+</head>
+<body>
+ 
+  <nav class="sidenav" id="sidebar">
+    <button id="toggle-btn">☰</button>
+    <a href="index.html">
+      <img src="../images/workspace.png" alt="" class="nav-icon">
+      <span class="label">Workspace</span>
+    </a>
+    <a href="calendar.html">
+      <img src="../images/calendar.png" alt="" class="nav-icon">
+      <span class="label">Calendar</span>
+    </a>
+    <a href="deadline.html">
+      <img src="../images/deadline.png" alt="" class="nav-icon">
+      <span class="label">Deadline</span>
+    </a>
+    
+    
+   
+  </nav>
+  <main class="content">
+    <div class="card">
+      <div class="container">
+        <h1>Horizon</h1>
+        <p>Welcome back "user"!</p>
+      </div>
+      <div class="today-card">
+        <h2>Happening Today</h2>
+        <ul id="happening-today" class="happening-list"></ul>
+        <div class="happening-links">
+          <a href="calendar.html">Open Calendar</a>
+          <a href="deadline.html">Open Deadlines</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="widgets">
+      <div class="widget todo">
+        <h3>To-do list</h3>
+        <form id="todo-form" class="todo-form">
+          <input type="text" id="todo-input" placeholder="Add a task..." required>
+          <input type="date" id="todo-due" title="Due date">
+          <button type="submit">+</button>
+        </form>
+        <ul id="todo-list" class="todo-list"></ul>
+      </div>
+      <div class="widget-mid">
+        <div class="widget pomodoro">
+          <h3>Pomodoro Timer</h3>
+          <div class="pomodoro-presets">
+            <button type="button" class="preset-btn" data-minutes="15">15</button>
+            <button type="button" class="preset-btn active" data-minutes="25">25</button>
+            <button type="button" class="preset-btn" data-minutes="45">45</button>
+          </div>
+          <div id="pomodoro-time" class="pomodoro-time">25:00</div>
+          <div class="pomodoro-buttons">
+            <button type="button" id="pomodoro-start">Start</button>
+            <button type="button" id="pomodoro-pause">Pause</button>
+            <button type="button" id="pomodoro-reset">Reset</button>
+          </div>
+        </div>
+        <div class="widget clock">
+          <h3>Clock</h3>
+          <div id="digital-clock" class="digital-clock">00:00:00</div>
+          <div id="digital-date" class="digital-date"></div>
+        </div>
+      </div>
+      <div class="widget calculator">
+        <h3>Calculator</h3>
+        <div id="calc-display" class="calc-display">0</div>
+        <div class="calc-buttons">
+          <button type="button" class="calc-btn" data-value="C">C</button>
+          <button type="button" class="calc-btn" data-value="/">/</button>
+          <button type="button" class="calc-btn" data-value="*">*</button>
+          <button type="button" class="calc-btn" data-value="-">-</button>
+
+          <button type="button" class="calc-btn" data-value="7">7</button>
+          <button type="button" class="calc-btn" data-value="8">8</button>
+          <button type="button" class="calc-btn" data-value="9">9</button>
+          <button type="button" class="calc-btn" data-value="+">+</button>
+
+          <button type="button" class="calc-btn" data-value="4">4</button>
+          <button type="button" class="calc-btn" data-value="5">5</button>
+          <button type="button" class="calc-btn" data-value="6">6</button>
+          <button type="button" class="calc-btn equals" data-value="=">=</button>
+
+          <button type="button" class="calc-btn" data-value="1">1</button>
+          <button type="button" class="calc-btn" data-value="2">2</button>
+          <button type="button" class="calc-btn" data-value="3">3</button>
+          <button type="button" class="calc-btn" data-value="0">0</button>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

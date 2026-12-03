@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deadline - Horizon</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../javascript/script.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Poppins&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="sidenav" id="sidebar">
+    <button id="toggle-btn">☰</button>
+    <a href="index.html">
+      <img src="../images/workspace.png" alt="" class="nav-icon">
+      <span class="label">Workspace</span>
+    </a>
+    <a href="calendar.html">
+      <img src="../images/calendar.png" alt="" class="nav-icon">
+      <span class="label">Calendar</span>
+    </a>
+    <a href="deadline.html">
+      <img src="../images/deadline.png" alt="" class="nav-icon">
+      <span class="label">Deadline</span>
+    </a>
+   
+  </nav>
+
+  <main class="content">
+    <div class="card deadline-card">
+      <div class="container">
+        <h1>Deadline</h1>
+      </div>
+    </div>
+
+    <button type="button" class="add-task-btn" id="add-task-btn">Add Task</button>
+
+    <div class="deadline-columns">
+      <div class="deadline-column" data-column="today">
+        <h3>Today</h3>
+        <ul class="deadline-list" id="list-today"></ul>
+      </div>
+      <div class="deadline-column" data-column="tomorrow">
+        <h3>Tomorrow</h3>
+        <ul class="deadline-list" id="list-tomorrow"></ul>
+      </div>
+      <div class="deadline-column" data-column="week">
+        <h3>This week</h3>
+        <ul class="deadline-list" id="list-week"></ul>
+      </div>
+    </div>
+  </main>
+
+  <div id="task-modal" class="task-modal hidden">
+    <div class="task-modal-card">
+      <button type="button" id="close-task-modal" class="close-btn">&times;</button>
+      <h2 id="task-modal-title">Add Task</h2>
+      <form id="task-form">
+        <label for="task-name">Task name</label>
+        <input type="text" id="task-name" required>
+
+        <label for="task-date">Due date</label>
+        <input type="date" id="task-date">
+
+        <label for="task-column">Column</label>
+        <select id="task-column" required>
+          <option value="today">Today</option>
+          <option value="tomorrow">Tomorrow</option>
+          <option value="week">This week</option>
+        </select>
+
+        <button type="submit" class="add-task-btn">Save</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
